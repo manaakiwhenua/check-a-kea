@@ -16,7 +16,24 @@ category=Vector
 tags=validation,polygon,land use,qa,qc,classification
 icon=icon.png
 changelog=0.5.0
-    - Use QGIS in-built configuration for handling user and project settings
+    - Requires QGIS 3.40 or later (previously 3.28)
+    - Settings now live in the QGIS project (layer, fields, filter, shortcuts) and in QGIS user settings (preferences), replacing config.json
+    - New settings dialog with validation of shortcuts and the unvalidated filter, plus an expression builder for the filter
+    - Multi-key shortcuts, and shortcuts that write NULL
+    - Shortcut values are edited with a widget matching the validation field's type; Date & Time values are written as UTC
+    - Add field dialog: choose the name, alias, type, length/precision and comment, limited to what the data source supports; Boolean by default
+    - Field type icons in the field pickers, footer and comment header; comment character counter for length-limited fields
+    - Comment field picker only offers text fields
+    - Layer picker only allows editable vector layers
+    - Selected display fields are kept where possible when changing layer
+    - Optional flash of preview values that changed after validating
+    - Save and discard edits buttons in the dock
+    - Reaching the end of the queue stays on the last feature; Previous/Next are disabled at the ends of the queue
+    - Footer counter updates when the attribute table is re-sorted
+    - Current feature is marked by the project's selection colour only; the fixed grey highlight is removed
+    - Auto-identify returns to the pan tool after each feature
+    - Fixes for duplicated signal connections, spurious edits when navigating, and the validation indicator on the last feature
+    - Faster navigation with the attribute table open
 
 experimental=False
 deprecated=False
